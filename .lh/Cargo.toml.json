@@ -1,0 +1,46 @@
+{
+    "sourceFile": "Cargo.toml",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 7,
+            "patches": [
+                {
+                    "date": 1763782973463,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1763785045895,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,5 +12,5 @@\n serde = { version = \"1.0\", features = [\"derive\"] }\n serde_json = \"1.0\"\n futures-util = \"0.3\"\n native-tls = \"0.2\"\n-indicator_math = \"0.3.0\"\n\\ No newline at end of file\n+indicator_math = \"0.4.0\"\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1763801635038,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,5 +12,5 @@\n serde = { version = \"1.0\", features = [\"derive\"] }\n serde_json = \"1.0\"\n futures-util = \"0.3\"\n native-tls = \"0.2\"\n-indicator_math = \"0.4.0\"\n\\ No newline at end of file\n+indicator_math = \"0.4.1\"\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1763801720102,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,5 +12,5 @@\n serde = { version = \"1.0\", features = [\"derive\"] }\n serde_json = \"1.0\"\n futures-util = \"0.3\"\n native-tls = \"0.2\"\n-indicator_math = \"0.4.1\"\n\\ No newline at end of file\n+indicator_math = \"0.4.0\"\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1763801978174,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,5 +12,4 @@\n serde = { version = \"1.0\", features = [\"derive\"] }\n serde_json = \"1.0\"\n futures-util = \"0.3\"\n native-tls = \"0.2\"\n-indicator_math = \"0.4.0\"\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1763802024749,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,4 +12,5 @@\n serde = { version = \"1.0\", features = [\"derive\"] }\n serde_json = \"1.0\"\n futures-util = \"0.3\"\n native-tls = \"0.2\"\n+indicator_math = \"0.4.0\"\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1763802718554,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,5 +12,5 @@\n serde = { version = \"1.0\", features = [\"derive\"] }\n serde_json = \"1.0\"\n futures-util = \"0.3\"\n native-tls = \"0.2\"\n-indicator_math = \"0.4.0\"\n\\ No newline at end of file\n+indicator_math = \"0.5.0\"\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1763804000519,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,5 +12,5 @@\n serde = { version = \"1.0\", features = [\"derive\"] }\n serde_json = \"1.0\"\n futures-util = \"0.3\"\n native-tls = \"0.2\"\n-indicator_math = \"0.5.0\"\n\\ No newline at end of file\n+indicator_math = \"0.6.0\"\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1763782973463,
+            "name": "Commit-0",
+            "content": "[package]\nname = \"deriv_trader\"\nversion = \"0.1.0\"\nedition = \"2021\"\n\n[dependencies]\nchrono = \"0.4\"\ncrossbeam = \"0.8\"\nctrlc = \"3.4\"\ntokio = { version = \"1\", features = [\"full\"] }\ntokio-tungstenite = { version = \"0.21\", features = [\"native-tls\"] }\nserde = { version = \"1.0\", features = [\"derive\"] }\nserde_json = \"1.0\"\nfutures-util = \"0.3\"\nnative-tls = \"0.2\"\nindicator_math = \"0.3.0\""
+        }
+    ]
+}
